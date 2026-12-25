@@ -5,7 +5,7 @@
 */
 const twoDWorks = [
   {
-    "image": "assets/images/LOVE.jpg",
+    "image": "LOVE.jpg",
     "title": "LOVE",
     "year": "",
     "medium": "",
@@ -13,7 +13,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Yesterday.jpg",
+    "image": "Yesterday.jpg",
     "title": "Yesterday",
     "year": "",
     "medium": "",
@@ -21,7 +21,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Bullrider.jpg",
+    "image": "Bullrider.jpg",
     "title": "Bullrider",
     "year": "",
     "medium": "",
@@ -29,7 +29,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Native Pride.jpg",
+    "image": "Native Pride.jpg",
     "title": "Native Pride",
     "year": "",
     "medium": "",
@@ -37,7 +37,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Native Chief.jpg",
+    "image": "Native Chief.jpg",
     "title": "Native Chief",
     "year": "",
     "medium": "",
@@ -45,7 +45,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Redcardinals.jpg",
+    "image": "Redcardinals.jpg",
     "title": "Red Cardinals",
     "year": "",
     "medium": "",
@@ -53,7 +53,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/White Buffalo.jpg",
+    "image": "White Buffalo.jpg",
     "title": "White Buffalo",
     "year": "",
     "medium": "",
@@ -61,7 +61,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Morning Spirit.jpg",
+    "image": "Morning Spirit.jpg",
     "title": "Morning Spirit",
     "year": "",
     "medium": "",
@@ -69,7 +69,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Steer Wrestler.jpg",
+    "image": "Steer Wrestler.jpg",
     "title": "Steer Wrestler",
     "year": "",
     "medium": "",
@@ -77,7 +77,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Barrel Racer edited.jpg",
+    "image": "Barrel Racer edited.jpg",
     "title": "Barrel Racer",
     "year": "",
     "medium": "",
@@ -85,7 +85,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Native Church Teepee.jpg",
+    "image": "Native Church Teepee.jpg",
     "title": "Native Church Teepee",
     "year": "",
     "medium": "",
@@ -93,7 +93,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled butterfly drawing.jpg",
+    "image": "Untitled butterfly drawing.jpg",
     "title": "Untitled (Butterfly Drawing)",
     "year": "",
     "medium": "",
@@ -101,7 +101,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled Eagle yellow background.jpg",
+    "image": "Untitled Eagle yellow background.jpg",
     "title": "Untitled (Eagle on Yellow Background)",
     "year": "",
     "medium": "",
@@ -109,7 +109,7 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled End of Trail on Buffalo Skull.jpg",
+    "image": "Untitled End of Trail on Buffalo Skull.jpg",
     "title": "Untitled (End of the Trail on Buffalo Skull)",
     "year": "",
     "medium": "",
@@ -120,7 +120,7 @@ const twoDWorks = [
 
 const threeDWorks = [
   {
-    "image": "assets/images/Brownhorse.jpg",
+    "image": "Brownhorse.jpg",
     "title": "Brown Horse",
     "year": "",
     "medium": "",
@@ -128,7 +128,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Horsessculpture.jpg",
+    "image": "Horsessculpture.jpg",
     "title": "Horse Sculpture",
     "year": "",
     "medium": "",
@@ -136,7 +136,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Sunrise Surprise.jpg",
+    "image": "Sunrise Surprise.jpg",
     "title": "Sunrise Surprise",
     "year": "",
     "medium": "",
@@ -144,7 +144,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Bluehorsesculpture.jpg",
+    "image": "Bluehorsesculpture.jpg",
     "title": "Blue Horse Sculpture",
     "year": "",
     "medium": "",
@@ -152,7 +152,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled bison skull.jpg",
+    "image": "Untitled bison skull.jpg",
     "title": "Untitled (Bison Skull)",
     "year": "",
     "medium": "",
@@ -160,7 +160,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled wood assemblage.jpg",
+    "image": "Untitled wood assemblage.jpg",
     "title": "Untitled (Wood Assemblage)",
     "year": "",
     "medium": "",
@@ -168,7 +168,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled wood carving 2021.jpg",
+    "image": "Untitled wood carving 2021.jpg",
     "title": "Untitled (Wood Carving, 2021)",
     "year": "",
     "medium": "",
@@ -176,7 +176,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled painted woodcarving eagle bear skull teepee.JPG",
+    "image": "Untitled painted woodcarving eagle bear skull teepee.JPG",
     "title": "Untitled (Painted Woodcarving: Eagle, Bear, Skull, and Teepee)",
     "year": "",
     "medium": "",
@@ -184,7 +184,7 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "assets/images/Untitled horseback rider red background tall woodpanel.jpg",
+    "image": "Untitled horseback rider red background tall woodpanel.jpg",
     "title": "Untitled (Horseback Rider on Red Background)",
     "year": "",
     "medium": "",
