@@ -115,6 +115,14 @@ const twoDWorks = [
     "medium": "",
     "dimensions": "",
     "description": ""
+  },
+  {
+    "image": "SpringInTheBearPawMountains.jpg",
+    "title": "Spring in the Bear Paw Mountains",
+    "year": "",
+    "medium": "",
+    "dimensions": "",
+    "description": ""
   }
 ];
 
