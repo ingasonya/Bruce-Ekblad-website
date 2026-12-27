@@ -129,18 +129,18 @@ const twoDWorks = [
 const threeDWorks = [
   {
     "image": "Brownhorse.jpg",
-    "title": "Brown Horse",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Ranch Horse",
+    "year": "2025",
+    "medium": "found objects",
+    "dimensions": "10 x 7 x 9 inches",
     "description": ""
   },
   {
     "image": "Horsessculpture.jpg",
-    "title": "Horse Sculpture",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Horses at Waterhole",
+    "year": "2025",
+    "medium": "found objects",
+    "dimensions": "12 x 6 x 7 inches",
     "description": ""
   },
   {
@@ -153,10 +153,10 @@ const threeDWorks = [
   },
   {
     "image": "Bluehorsesculpture.jpg",
-    "title": "Blue Horse Sculpture",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Blue Angel",
+    "year": "2025",
+    "medium": "Found objects",
+    "dimensions": "11 x 6 x 5 inches",
     "description": ""
   },
   {
