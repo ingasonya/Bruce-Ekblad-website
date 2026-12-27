@@ -104,7 +104,7 @@ const twoDWorks = [
     "image": "Native Pride.jpg",
     "title": "Native Pride",
     "year": "2018",
-    "medium": "Marker, sticker",
+    "medium": "marker, sticker",
     "dimensions": "",
     "description": ""
   },
@@ -112,7 +112,7 @@ const twoDWorks = [
     "image": "Native Chief.jpg",
     "title": "Native Chief",
     "year": "2025",
-    "medium": "Marker on canvas",
+    "medium": "marker on canvas",
     "dimensions": "11 1/2 x 9 1/2 inches",
     "description": ""
   },
