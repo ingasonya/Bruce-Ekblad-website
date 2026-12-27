@@ -7,41 +7,41 @@ const twoDWorks = [
   {
     "image": "LOVE.jpg",
     "title": "LOVE",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2023",
+    "medium": "marker on paper",
+    "dimensions": "10 1/2 x 8 1/2 inches",
     "description": ""
   },
   {
     "image": "Yesterday.jpg",
     "title": "Yesterday",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2020",
+    "medium": "marker on paper",
+    "dimensions": "11 3/4 x 9 3/4 inches",
     "description": ""
   },
   {
     "image": "Bullrider.jpg",
     "title": "Bullrider",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2026",
+    "medium": "acrylic, wood burn on wood panel, PE and polyester floral decorations on frame",
+    "dimensions": "24 x 19 inches",
     "description": ""
   },
   {
     "image": "Native Pride.jpg",
     "title": "Native Pride",
-    "year": "",
-    "medium": "",
+    "year": "2018",
+    "medium": "Marker, sticker",
     "dimensions": "",
     "description": ""
   },
   {
     "image": "Native Chief.jpg",
     "title": "Native Chief",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2025",
+    "medium": "Marker on canvas",
+    "dimensions": "11 1/2 x 9 1/2 inches",
     "description": ""
   },
   {
@@ -55,57 +55,57 @@ const twoDWorks = [
   {
     "image": "White Buffalo.jpg",
     "title": "White Buffalo",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2021",
+    "medium": "marker on paper",
+    "dimensions": "16 x 20 inches",
     "description": ""
   },
   {
     "image": "Morning Spirit.jpg",
     "title": "Morning Spirit",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2025",
+    "medium": "acrylic, magpie feather, mirror (butterfly), collaged printed paper on canvas",
+    "dimensions": "35 x 23 3/4 inches",
     "description": ""
   },
   {
     "image": "Steer Wrestler.jpg",
     "title": "Steer Wrestler",
-    "year": "",
-    "medium": "",
+    "year": "2024",
+    "medium": "graphite, color pencil on paper",
     "dimensions": "",
     "description": ""
   },
   {
     "image": "Barrel Racer edited.jpg",
     "title": "Barrel Racer",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "1989",
+    "medium": "acrylic on canvas, found objects (PE and polyester floral decorations, metallic spray, painted feather, plastic animal figures, sticker",
+    "dimensions": "23 x 14 3/4 inches",
     "description": ""
   },
   {
     "image": "Native Church Teepee.jpg",
     "title": "Native Church Teepee",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2020",
+    "medium": "acrylic on canvas",
+    "dimensions": "11 1/2 x 9 1/3 inches",
     "description": ""
   },
   {
     "image": "Untitled butterfly drawing.jpg",
     "title": "Untitled (Butterfly Drawing)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2025",
+    "medium": "color pencil, graphite, stickers on paper",
+    "dimensions": "11 1/2 x 9 1/2 inches",
     "description": ""
   },
   {
     "image": "Untitled Eagle yellow background.jpg",
-    "title": "Untitled (Eagle on Yellow Background)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Untitled (eagle on yellow background)",
+    "year": "2025",
+    "medium": "marker on paper",
+    "dimensions": "11 x 14 inches",
     "description": ""
   },
   {
@@ -129,50 +129,50 @@ const twoDWorks = [
 const threeDWorks = [
   {
     "image": "Untitled bison skull.jpg",
-    "title": "Untitled (Bison Skull)",
-    "year": "",
-    "medium": "",
+    "title": "Untitled (bison skull)",
+    "year": "2020",
+    "medium": "bison skull, acrylic, marker, wood, fabric, metal bell, leather drums, feathers, beads, PE and polyester floral decorations, plastic eagle figure, earring, plastic decorative chains, ribbons",
     "dimensions": "",
     "description": ""
   },
   {
     "image": "Untitled wood assemblage.jpg",
-    "title": "Untitled (Wood Assemblage)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Untitled (wood assemblage)",
+    "year": "2026",
+    "medium": "wood, acrylic, musselshells, pine cones, PE and polyester floral decorations",
+    "dimensions": "20 1/2 x 40 1/2 x 5 inches",
     "description": ""
   },
   {
     "image": "Sunrise Surprise.jpg",
     "title": "Sunrise Surprise",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "year": "2026",
+    "medium": "acrylic on cotton wood",
+    "dimensions": "16 1/2 x 9 x 3 inches",
     "description": ""
   },
   {
     "image": "Untitled painted woodcarving eagle bear skull teepee.JPG",
-    "title": "Untitled (Painted Woodcarving: Eagle, Bear, Skull, and Teepee)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Untitled (woodcarving: teepee landscape, bison skull, bear and eagle)",
+    "year": "ca. 2021",
+    "medium": "wood, acrylic",
+    "dimensions": "22 1/4 x 4 1/2 x 2 3/4 inches",
     "description": ""
   },
   {
     "image": "Untitled wood carving 2021.jpg",
-    "title": "Untitled (WoodCarving, 2021)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Untitled (woodcarving: teepee)",
+    "year": "2021",
+    "medium": "cottonwood, acrylic",
+    "dimensions": "18 3/4 x 5 1/2 x 3 1/2 inches",
     "description": ""
   },
   {
     "image": "Untitled horseback rider red background tall woodpanel.jpg",
-    "title": "Untitled (Horseback Rider on Red Background)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Untitled (horseback rider on red background)",
+    "year": "ca. 2024",
+    "medium": "acrylic, varnish, graphite, incising and wood burning on wood",
+    "dimensions": "24 x 5 1/2 inches",
     "description": ""
   },
   {
@@ -187,7 +187,7 @@ const threeDWorks = [
     "image": "Bluehorsesculpture.jpg",
     "title": "Blue Angel",
     "year": "2025",
-    "medium": "Found objects",
+    "medium": "found objects",
     "dimensions": "11 x 6 x 5 inches",
     "description": ""
   },
