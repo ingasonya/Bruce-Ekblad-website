@@ -14,7 +14,7 @@ const twoDWorks = [
   },
   {
     "image": "Bullrider.jpg",
-    "title": "Bullrider",
+    "title": "Bull Rider",
     "year": "2026",
     "medium": "acrylic, wood burn on wood panel, PE and polyester floral decorations on frame",
     "dimensions": "24 x 19 inches",
