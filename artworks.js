@@ -128,38 +128,6 @@ const twoDWorks = [
 
 const threeDWorks = [
   {
-    "image": "Brownhorse.jpg",
-    "title": "Ranch Horse",
-    "year": "2025",
-    "medium": "found objects",
-    "dimensions": "10 x 7 x 9 inches",
-    "description": ""
-  },
-  {
-    "image": "Horsessculpture.jpg",
-    "title": "Horses at Waterhole",
-    "year": "2025",
-    "medium": "found objects",
-    "dimensions": "12 x 6 x 7 inches",
-    "description": ""
-  },
-  {
-    "image": "Sunrise Surprise.jpg",
-    "title": "Sunrise Surprise",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
-    "description": ""
-  },
-  {
-    "image": "Bluehorsesculpture.jpg",
-    "title": "Blue Angel",
-    "year": "2025",
-    "medium": "Found objects",
-    "dimensions": "11 x 6 x 5 inches",
-    "description": ""
-  },
-  {
     "image": "Untitled bison skull.jpg",
     "title": "Untitled (Bison Skull)",
     "year": "",
@@ -176,8 +144,8 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "Untitled wood carving 2021.jpg",
-    "title": "Untitled (Wood Carving, 2021)",
+    "image": "Sunrise Surprise.jpg",
+    "title": "Sunrise Surprise",
     "year": "",
     "medium": "",
     "dimensions": "",
@@ -192,11 +160,43 @@ const threeDWorks = [
     "description": ""
   },
   {
+    "image": "Untitled wood carving 2021.jpg",
+    "title": "Untitled (Wood Carving, 2021)",
+    "year": "",
+    "medium": "",
+    "dimensions": "",
+    "description": ""
+  },
+  {
     "image": "Untitled horseback rider red background tall woodpanel.jpg",
     "title": "Untitled (Horseback Rider on Red Background)",
     "year": "",
     "medium": "",
     "dimensions": "",
+    "description": ""
+  },
+  {
+    "image": "Horsessculpture.jpg",
+    "title": "Horses at Waterhole",
+    "year": "2025",
+    "medium": "found objects",
+    "dimensions": "12 x 6 x 7 inches",
+    "description": ""
+  },
+  {
+    "image": "Bluehorsesculpture.jpg",
+    "title": "Blue Angel",
+    "year": "2025",
+    "medium": "Found objects",
+    "dimensions": "11 x 6 x 5 inches",
+    "description": ""
+  },
+  {
+    "image": "Brownhorse.jpg",
+    "title": "Ranch Horse",
+    "year": "2025",
+    "medium": "found objects",
+    "dimensions": "10 x 7 x 9 inches",
     "description": ""
   }
 ];
