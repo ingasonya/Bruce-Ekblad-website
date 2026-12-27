@@ -5,11 +5,67 @@
 */
 const twoDWorks = [
   {
+    "image": "Barrel Racer edited.jpg",
+    "title": "Barrel Racer",
+    "year": "1989",
+    "medium": "acrylic on canvas, found objects (PE and polyester floral decorations, metallic spray, painted feather, plastic animal figures, sticker",
+    "dimensions": "23 x 14 3/4 inches",
+    "description": ""
+  },
+  {
+    "image": "Bullrider.jpg",
+    "title": "Bullrider",
+    "year": "2026",
+    "medium": "acrylic, wood burn on wood panel, PE and polyester floral decorations on frame",
+    "dimensions": "24 x 19 inches",
+    "description": ""
+  },
+  {
+    "image": "Steer Wrestler.jpg",
+    "title": "Steer Wrestler",
+    "year": "2024",
+    "medium": "graphite, color pencil on paper",
+    "dimensions": "",
+    "description": ""
+  },
+  {
     "image": "LOVE.jpg",
     "title": "LOVE",
     "year": "2023",
     "medium": "marker on paper",
     "dimensions": "10 1/2 x 8 1/2 inches",
+    "description": ""
+  },
+  {
+    "image": "Untitled butterfly drawing.jpg",
+    "title": "Untitled (Butterfly Drawing)",
+    "year": "2025",
+    "medium": "color pencil, graphite, stickers on paper",
+    "dimensions": "11 1/2 x 9 1/2 inches",
+    "description": ""
+  },
+  {
+    "image": "Redcardinals.jpg",
+    "title": "Spring Cardinals",
+    "year": "2026",
+    "medium": "mixed media",
+    "dimensions": "15 x 17 inches",
+    "description": ""
+  },
+  {
+    "image": "Native Church Teepee.jpg",
+    "title": "Native Church Teepee",
+    "year": "2020",
+    "medium": "acrylic on canvas",
+    "dimensions": "11 1/2 x 9 1/3 inches",
+    "description": ""
+  },
+  {
+    "image": "Morning Spirit.jpg",
+    "title": "Morning Spirit",
+    "year": "2025",
+    "medium": "acrylic, magpie feather, mirror (butterfly), collaged printed paper on canvas",
+    "dimensions": "35 x 23 3/4 inches",
     "description": ""
   },
   {
@@ -21,11 +77,27 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "Bullrider.jpg",
-    "title": "Bullrider",
-    "year": "2026",
-    "medium": "acrylic, wood burn on wood panel, PE and polyester floral decorations on frame",
-    "dimensions": "24 x 19 inches",
+    "image": "White Buffalo.jpg",
+    "title": "White Buffalo",
+    "year": "2021",
+    "medium": "marker on paper",
+    "dimensions": "16 x 20 inches",
+    "description": ""
+  },
+  {
+    "image": "Untitled End of Trail on Buffalo Skull.jpg",
+    "title": "Untitled (End of the Trail on Buffalo Skull)",
+    "year": "",
+    "medium": "",
+    "dimensions": "",
+    "description": ""
+  },
+  {
+    "image": "SpringInTheBearPawMountains.jpg",
+    "title": "Spring in the Bear Paw Mountains",
+    "year": "",
+    "medium": "",
+    "dimensions": "",
     "description": ""
   },
   {
@@ -45,83 +117,11 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "Redcardinals.jpg",
-    "title": "Spring Cardinals",
-    "year": "2026",
-    "medium": "mixed media",
-    "dimensions": "15 x 17 inches",
-    "description": ""
-  },
-  {
-    "image": "White Buffalo.jpg",
-    "title": "White Buffalo",
-    "year": "2021",
-    "medium": "marker on paper",
-    "dimensions": "16 x 20 inches",
-    "description": ""
-  },
-  {
-    "image": "Morning Spirit.jpg",
-    "title": "Morning Spirit",
-    "year": "2025",
-    "medium": "acrylic, magpie feather, mirror (butterfly), collaged printed paper on canvas",
-    "dimensions": "35 x 23 3/4 inches",
-    "description": ""
-  },
-  {
-    "image": "Steer Wrestler.jpg",
-    "title": "Steer Wrestler",
-    "year": "2024",
-    "medium": "graphite, color pencil on paper",
-    "dimensions": "",
-    "description": ""
-  },
-  {
-    "image": "Barrel Racer edited.jpg",
-    "title": "Barrel Racer",
-    "year": "1989",
-    "medium": "acrylic on canvas, found objects (PE and polyester floral decorations, metallic spray, painted feather, plastic animal figures, sticker",
-    "dimensions": "23 x 14 3/4 inches",
-    "description": ""
-  },
-  {
-    "image": "Native Church Teepee.jpg",
-    "title": "Native Church Teepee",
-    "year": "2020",
-    "medium": "acrylic on canvas",
-    "dimensions": "11 1/2 x 9 1/3 inches",
-    "description": ""
-  },
-  {
-    "image": "Untitled butterfly drawing.jpg",
-    "title": "Untitled (Butterfly Drawing)",
-    "year": "2025",
-    "medium": "color pencil, graphite, stickers on paper",
-    "dimensions": "11 1/2 x 9 1/2 inches",
-    "description": ""
-  },
-  {
     "image": "Untitled Eagle yellow background.jpg",
     "title": "Untitled (eagle on yellow background)",
     "year": "2025",
     "medium": "marker on paper",
     "dimensions": "11 x 14 inches",
-    "description": ""
-  },
-  {
-    "image": "Untitled End of Trail on Buffalo Skull.jpg",
-    "title": "Untitled (End of the Trail on Buffalo Skull)",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
-    "description": ""
-  },
-  {
-    "image": "SpringInTheBearPawMountains.jpg",
-    "title": "Spring in the Bear Paw Mountains",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
     "description": ""
   }
 ];
