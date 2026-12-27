@@ -21,11 +21,11 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "Steer Wrestler.jpg",
-    "title": "Steer Wrestler",
-    "year": "2024",
-    "medium": "graphite, color pencil on paper",
-    "dimensions": "",
+    "image": "Redcardinals.jpg",
+    "title": "Spring Cardinals",
+    "year": "2026",
+    "medium": "mixed media",
+    "dimensions": "15 x 17 inches",
     "description": ""
   },
   {
@@ -45,11 +45,11 @@ const twoDWorks = [
     "description": ""
   },
   {
-    "image": "Redcardinals.jpg",
-    "title": "Spring Cardinals",
-    "year": "2026",
-    "medium": "mixed media",
-    "dimensions": "15 x 17 inches",
+    "image": "Steer Wrestler.jpg",
+    "title": "Steer Wrestler",
+    "year": "2024",
+    "medium": "graphite, color pencil on paper",
+    "dimensions": "",
     "description": ""
   },
   {
