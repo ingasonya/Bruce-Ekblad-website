@@ -122,7 +122,7 @@ const twoDWorks = [
     "year": "2025",
     "medium": "marker on paper",
     "dimensions": "11 x 14 inches",
-    "description": ""
+    "description": "Eagles are very special to me - they carry our prayers to the Creator."
   }
 ];
 
