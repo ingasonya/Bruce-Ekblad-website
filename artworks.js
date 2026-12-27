@@ -46,10 +46,10 @@ const twoDWorks = [
   },
   {
     "image": "Redcardinals.jpg",
-    "title": "Red Cardinals",
-    "year": "",
-    "medium": "",
-    "dimensions": "",
+    "title": "Spring Cardinals",
+    "year": "2026",
+    "medium": "mixed media",
+    "dimensions": "15 x 17 inches",
     "description": ""
   },
   {
