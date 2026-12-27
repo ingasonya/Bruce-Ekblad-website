@@ -161,7 +161,7 @@ const threeDWorks = [
   },
   {
     "image": "Untitled wood carving 2021.jpg",
-    "title": "Untitled (Wood Carving, 2021)",
+    "title": "Untitled (WoodCarving, 2021)",
     "year": "",
     "medium": "",
     "dimensions": "",
