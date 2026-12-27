@@ -144,19 +144,19 @@ const threeDWorks = [
     "description": ""
   },
   {
-    "image": "Sunrise Surprise.jpg",
-    "title": "Sunrise Surprise",
-    "year": "2026",
-    "medium": "acrylic on cotton wood",
-    "dimensions": "16 1/2 x 9 x 3 inches",
-    "description": ""
-  },
-  {
     "image": "Untitled painted woodcarving eagle bear skull teepee.JPG",
     "title": "Untitled (woodcarving: teepee landscape, bison skull, bear and eagle)",
     "year": "ca. 2021",
     "medium": "wood, acrylic",
     "dimensions": "22 1/4 x 4 1/2 x 2 3/4 inches",
+    "description": ""
+  },
+  {
+    "image": "Sunrise Surprise.jpg",
+    "title": "Sunrise Surprise",
+    "year": "2026",
+    "medium": "acrylic on cotton wood",
+    "dimensions": "16 1/2 x 9 x 3 inches",
     "description": ""
   },
   {
